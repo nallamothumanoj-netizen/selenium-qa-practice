@@ -43,8 +43,8 @@ public class Day1SeleniumBasics {
             WebElement flashMsg = wait.until(
                 ExpectedConditions.visibilityOfElementLocated(By.id("flash"))
             );
-            System.out.println("Login Status: " + flashMsg.getText());
-
+            //System.out.println("Login Status: " + flashMsg.getText());
+            System.out.println("Login Status: " + flashMsg.getText().split("\n")[0].trim());
             // Step 7: Practice Dropdown selection on another page
             driver.get("https://the-internet.herokuapp.com/dropdown");
             WebElement dropdownEl = wait.until(
@@ -55,7 +55,7 @@ public class Day1SeleniumBasics {
             System.out.println("Selected Option: " + dropdown.getFirstSelectedOption().getText());
 
         } finally {
-            // Step 8: Always close browser cleanly
+            // Step 8: Always close browser cleanly   
             driver.quit();
         }
     }
