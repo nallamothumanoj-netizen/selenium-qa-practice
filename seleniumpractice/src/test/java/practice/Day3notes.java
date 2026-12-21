@@ -8,7 +8,8 @@ public class Day3notes {
 
 	public static void main(String[] args) throws InterruptedException {
 		WebDriver driver = new ChromeDriver();
-	    driver.get("https://the-internet.herokuapp.com/login");
+		driver.manage().window().maximize();	    
+		driver.get("https://the-internet.herokuapp.com/login");
 	    Thread.sleep(2000); // pauses 2 seconds so you can see the page load
 
 	    driver.findElement(By.id("username")).sendKeys("tomsmith");
