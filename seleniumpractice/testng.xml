@@ -2,6 +2,7 @@
 <suite name="QA Regression Suite" parallel="false">
   <parameter name="browser" value="chrome"/>
   <parameter name="appUrl" value="https://the-internet.herokuapp.com/login"/>
+
   <test name="Authentication and Record Tests">
     <groups>
       <run>
@@ -12,6 +13,12 @@
     <classes>
       <class name="practice.tests.SeleniumTestNGEndToEndTest"/>
       <class name="practice.tests.TestAttributesDemo"/>
+    </classes>
+  </test>
+
+  <test name="Checkout E2E">
+    <classes>
+      <class name="practice.tests.CheckoutFlowTest"/>
     </classes>
   </test>
 </suite>
