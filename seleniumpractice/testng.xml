@@ -21,4 +21,10 @@
       <class name="practice.tests.CheckoutFlowTest"/>
     </classes>
   </test>
+
+  <test name="Promo Checkout Tests">
+    <classes>
+      <class name="practice.tests.PromoCheckoutTest"/>
+    </classes>
+  </test>
 </suite>

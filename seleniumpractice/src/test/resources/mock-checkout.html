@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Checkout Promo Practice</title>
+</head>
+<body>
+    <h2>Order Summary</h2>
+    <p>Subtotal: $<span id="subtotal">60.00</span></p>
+    <p>Shipping: $<span id="shipping">10.00</span></p>
+    <p>Total Payable: <strong id="final-total">$70.00</strong></p>
+
+    <input type="text" id="promo-input" placeholder="Enter promo code" />
+    <button id="apply-promo-btn" onclick="applyPromo()">Apply</button>
+    <p id="promo-message" style="display:none;"></p>
+
+    <script>
+        function applyPromo() {
+            const code = document.getElementById('promo-input').value.trim().toUpperCase();
+            const subtotal = 60.00;
+            const shipping = 10.00;
+            const msgEl = document.getElementById('promo-message');
+            const totalEl = document.getElementById('final-total');
+
+            msgEl.style.display = 'block';
+
+            if (code === 'SAVE20' && subtotal >= 50.00) {
+                const discountedSubtotal = subtotal * 0.80;
+                const finalAmount = (discountedSubtotal + shipping).toFixed(2);
+                totalEl.textContent = '$' + finalAmount;
+                msgEl.textContent = 'Promo applied! 20% discount added to subtotal.';
+            } else {
+                msgEl.textContent = 'Invalid or ineligible promo code.';
+            }
+        }
+    </script>
+</body>
+</html>
