@@ -5,8 +5,10 @@ End-to-end UI test automation suite built with **Java**, **Selenium WebDriver**,
 ## Automated Flows
 
 ### 1. Authentication Flow (`the-internet.herokuapp.com`)
-* **Pages:** `BaseTest`, `LoginPage`, `SecureAreaPage`
-* **Tests:** `LoginTestNG`, `LoginPomTest`, `LoginNegativeTest`
+*  **Pages:** `LoginPage`, `SecureAreaPage`
+*  **Tests:** `LoginTestNG`, `LoginNegativeTest`
+*  **Base / Setup:** `BaseTest` (shared ChromeOptions & teardown)
+
 
 ### 2. E-Commerce Checkout Flow (`automationexercise.com`)
 * **Pages:** `ProductsPage`, `CartCheckoutPage`, `PaymentPage`
@@ -14,7 +16,7 @@ End-to-end UI test automation suite built with **Java**, **Selenium WebDriver**,
 * **Suite Runner:** `testng.xml`
 
 ### Promo Checkout Automation (POM + TestNG)
-- **Page Object:** `src/test/java/practice/pages/CheckoutPromoPage.java`
-- **Test Class:** `src/test/java/practice/tests/PromoCheckoutTest.java` (`SAVE20` subtotal-only discount, invalid code rejection, trim/case normalization)
-- **Mock Page:** `src/test/resources/mock-checkout.html`
-- **Suite Note:** `TestAttributesDemo` contains an intentional failure/skip demo in the full regression run.
+* **Page Object:** `src/test/java/practice/pages/CheckoutPromoPage.java`
+* **Test Class:** `src/test/java/practice/tests/PromoCheckoutTest.java` (`SAVE20` subtotal-only discount, invalid code rejection, trim/case normalization)
+* **Mock Page:** `src/test/resources/mock-checkout.html`
+* **Suite Note:** `TestAttributesDemo` contains an intentional failure/skip demo in the full regression run.
