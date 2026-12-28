@@ -45,6 +45,7 @@ public class Day1SeleniumBasics {
             );
             //System.out.println("Login Status: " + flashMsg.getText());
             System.out.println("Login Status: " + flashMsg.getText().split("\n")[0].trim());
+            
             // Step 7: Practice Dropdown selection on another page
             driver.get("https://the-internet.herokuapp.com/dropdown");
             WebElement dropdownEl = wait.until(
